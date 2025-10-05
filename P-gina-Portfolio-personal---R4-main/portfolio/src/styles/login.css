@@ -1,0 +1,142 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at top, #0b0f19 0%, #0a1323 80%);
+  color: #e9f0ff;
+  overflow-y: auto; /* ✅ permite scroll */
+  overflow-x: hidden;
+  position: fixed; /* ✅ elimina la línea blanca */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+}
+
+.login-card {
+  background: linear-gradient(180deg, rgba(17,26,46,1) 0%, rgba(13,21,38,1) 100%);
+  border: 1px solid #24365d;
+  border-radius: 18px;
+  padding: 28px 32px;
+  width: 350px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  text-align: center;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.login-card h2 {
+  margin-bottom: 8px;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+.login-hint {
+  color: #8fa9d9;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #9fb4d8;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid #293657;
+  background-color: #0b1325;
+  color: #e9f0ff;
+  transition: 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6ea8fe;
+  box-shadow: 0 0 6px rgba(110, 168, 254, 0.4);
+}
+
+.error {
+  color: #ff6b6b;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ====== BOTONES ====== */
+.login-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+button {
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background-color: #6ea8fe;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(110, 168, 254, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #5c96ec;
+}
+
+.btn-secondary {
+  background-color: #1a2946;
+  color: #e9f0ff;
+  border: 1px solid #2f4673;
+}
+
+.btn-secondary:hover {
+  background-color: #243a63;
+}
+
+/* ====== ANIMACIONES ====== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 500px) {
+  .login-card {
+    width: 90%;
+    padding: 24px;
+  }
+
+  .login-card h2 {
+    font-size: 1.3rem;
+  }
+
+  .login-hint {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,78 @@
+.contact-section { text-align:center; padding:40px 20px; }
+.show-form-btn { padding:10px 20px; margin:20px 0; border-radius:6px; border:none; background-color:#007bff; color:white; cursor:pointer; }
+.show-form-btn:hover { background-color:#0056b3; }
+.contact-form { display:flex; flex-direction:column; align-items:center; gap:15px; max-width:400px; margin:0 auto; }
+.contact-form input, .contact-form textarea { width:100%; padding:10px; border-radius:6px; border:1px solid #ccc; }
+.contact-form input.invalid, .contact-form textarea.invalid { border:2px solid red; }
+.contact-form button { padding:10px 20px; border-radius:6px; border:none; background-color:#007bff; color:white; cursor:pointer; }
+.contact-form button:hover { background-color:#0056b3; }
+.error { color:red; font-weight:bold; }
+.success { color:green; font-weight:bold; }
+
+.contact-info {
+  background: #111827;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 20px;
+  color: #e5e7eb;
+  text-align: center;
+}
+
+.contact-info p {
+  margin: 5px 0;
+}
+
+.edit-contact-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.edit-contact-fields input {
+  background: #1f2937;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 8px;
+  color: white;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.contact-buttons button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.edit-btn {
+  background-color: #3b82f6;
+  color: white;
+}
+.edit-btn:hover {
+  background-color: #2563eb;
+}
+
+.save-btn {
+  background-color: #10b981;
+  color: white;
+}
+.save-btn:hover {
+  background-color: #059669;
+}
+
+.cancel-btn {
+  background-color: #6b7280;
+  color: white;
+}
+.cancel-btn:hover {
+  background-color: #4b5563;
+}
